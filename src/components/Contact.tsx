@@ -8,72 +8,23 @@ const Contact = () => {
         <h3>Contact</h3>
         <div className="contact-flex">
           <div className="contact-box">
+            <h4>Book a Call</h4>
+            <p><a href="https://calendly.com/abdullah-brandmanager/30min" target="_blank" rel="noreferrer" data-cursor="disable">Calendly — Free 30min Strategy Call</a></p>
+            <h4>Email</h4>
+            <p><a href="mailto:abdul.brandmanager@gmail.com" data-cursor="disable">abdul.brandmanager@gmail.com</a></p>
+            <h4>Experience</h4>
+            <p>8+ Years · 70+ Brands · 10+ Marketplaces</p>
+          </div>
+          <div className="contact-box">
             <h4>Connect</h4>
-            <p>
-              <a
-                href="https://www.linkedin.com/in/akashrmalhotra/"
-                target="_blank"
-                rel="noreferrer"
-                data-cursor="disable"
-              >
-                LinkedIn — akashrmalhotra
-              </a>
-            </p>
-            <h4>Education</h4>
-            <p>
-              PGPWE (MBA), Indian Institute of Management, Lucknow — 2021–2023
-            </p>
-            <p>
-              B.Tech Computer Science, Manav Rachna Educational Institutions —
-              2009–2013
-            </p>
+            <a href="https://calendly.com/abdullah-brandmanager/30min" target="_blank" rel="noreferrer" data-cursor="disable" className="contact-social">Book Strategy Call <MdArrowOutward /></a>
+            <a href="https://www.linkedin.com/in/abdullah-brandmanager" target="_blank" rel="noreferrer" data-cursor="disable" className="contact-social">LinkedIn <MdArrowOutward /></a>
+            <a href="https://www.upwork.com" target="_blank" rel="noreferrer" data-cursor="disable" className="contact-social">Upwork Profile <MdArrowOutward /></a>
+            <a href="mailto:abdul.brandmanager@gmail.com" data-cursor="disable" className="contact-social">Email Me <MdArrowOutward /></a>
           </div>
           <div className="contact-box">
-            <h4>Social</h4>
-            <a
-              href="https://github.com/akashrmalhotra"
-              target="_blank"
-              rel="noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              GitHub <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/akashrmalhotra/"
-              target="_blank"
-              rel="noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              LinkedIn <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.youtube.com/@Leftbraincoder"
-              target="_blank"
-              rel="noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              YouTube <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.instagram.com/leftbraincoder/"
-              target="_blank"
-              rel="noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Instagram <MdArrowOutward />
-            </a>
-          </div>
-          <div className="contact-box">
-            <h2>
-              Designed and Developed <br /> by <span>Akash Malhotra</span>
-            </h2>
-            <h5>
-              <MdCopyright /> 2026
-            </h5>
+            <h2>E-Commerce Brand Manager <br /> <span>Abdullah</span></h2>
+            <h5><MdCopyright /> 2026 · abdullah.fyi</h5>
           </div>
         </div>
       </div>

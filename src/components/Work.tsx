@@ -1,36 +1,49 @@
 import { useState, useCallback } from "react";
 import "./styles/Work.css";
-import WorkImage from "./WorkImage";
 import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "CallHQ",
-    category: "Voice AI Calling Platform",
-    tools: "Voice AI, Calling Automation, CRM Integrations",
-    image: "/images/callhq.png",
-    link: "https://callhq.ai",
+    title: "AXIL",
+    category: "Tactical Audio — Full Brand Management",
+    tools: "PPC, Catalog, Buy Box Optimization, Launch Strategy",
+    result: "+174% YoY · $1.8M Revenue",
+    color: "#111",
   },
   {
-    title: "Whatsapp Automation",
-    category: "WABA Application",
-    tools: "WhatsApp Business API, Workflow Automation, Notifications",
-    image: "/images/whatsapp.png",
-    link: "https://whatsapp.callhq.ai",
+    title: "Grotrax",
+    category: "Lawn & Garden — Seasonal Scaling",
+    tools: "PPC Management, Inventory Coordination, Catalog",
+    result: "+67% YoY · $1M+ Revenue",
+    color: "#111",
   },
   {
-    title: "Broki",
-    category: "Real Estate Platform for FnB Industry",
-    tools: "Property Discovery, Lead Management, Marketplace Workflows",
-    image: "/images/broki.png",
-    link: "https://broki.in",
+    title: "Paulina Fitness",
+    category: "Supplements — Full Amazon Launch",
+    tools: "Brand Launch, Listing Build, PPC, Keyword Seeding",
+    result: "Zero to $568K · +264% Traffic",
+    color: "#111",
   },
   {
-    title: "Orrdr.com",
-    category: "Ecommerce Platform and Mobile App",
-    tools: "Ecommerce, Mobile Experience, Order Management",
-    image: "/images/orrdr.png",
-    link: "https://orrdr.com",
+    title: "OurKindra",
+    category: "Health & Wellness — Growth Management",
+    tools: "PPC, Catalog, Buy Box, Traffic Growth",
+    result: "+75% YoY · 99.69% Buy Box",
+    color: "#111",
+  },
+  {
+    title: "Opopop",
+    category: "Food & Beverage — Account Management",
+    tools: "PPC, Catalog, Seasonal Strategy, DSP",
+    result: "+92% YoY · $1M+ Revenue",
+    color: "#111",
+  },
+  {
+    title: "Ramen Bae",
+    category: "Food Brand — Brand Management",
+    tools: "PPC, Listing Optimization, Launch Strategy",
+    result: "+16% YoY · Consistent Growth",
+    color: "#111",
   },
 ];
 
@@ -68,7 +81,6 @@ const Work = () => {
         </h2>
 
         <div className="carousel-wrapper">
-          {/* Navigation Arrows */}
           <button
             className="carousel-arrow carousel-arrow-left"
             onClick={goToPrev}
@@ -86,7 +98,6 @@ const Work = () => {
             <MdArrowForward />
           </button>
 
-          {/* Slides */}
           <div className="carousel-track-container">
             <div
               className="carousel-track"
@@ -107,17 +118,49 @@ const Work = () => {
                           {project.category}
                         </p>
                         <div className="carousel-tools">
-                          <span className="tools-label">Tools & Features</span>
+                          <span className="tools-label">Services Delivered</span>
                           <p>{project.tools}</p>
+                        </div>
+                        <div className="carousel-tools" style={{marginTop: "12px"}}>
+                          <span className="tools-label">Result</span>
+                          <p style={{color: "#22d3ee", fontWeight: 500}}>{project.result}</p>
                         </div>
                       </div>
                     </div>
                     <div className="carousel-image-wrapper">
-                      <WorkImage
-                        image={project.image}
-                        alt={project.title}
-                        link={project.link}
-                      />
+                      <div style={{
+                        width: "100%",
+                        height: "100%",
+                        background: "#0a0a0a",
+                        border: "1px solid #222",
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        borderRadius: "8px",
+                      }}>
+                        <div style={{textAlign: "center"}}>
+                          <div style={{
+                            fontSize: "clamp(48px, 8vw, 96px)",
+                            fontFamily: "'Geist', sans-serif",
+                            fontWeight: 600,
+                            color: "#fff",
+                            letterSpacing: "4px",
+                            lineHeight: 1,
+                          }}>
+                            {project.title}
+                          </div>
+                          <div style={{
+                            fontSize: "13px",
+                            color: "#22d3ee",
+                            letterSpacing: "3px",
+                            textTransform: "uppercase",
+                            marginTop: "16px",
+                            fontFamily: "monospace",
+                          }}>
+                            {project.result}
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -125,13 +168,11 @@ const Work = () => {
             </div>
           </div>
 
-          {/* Dot Indicators */}
           <div className="carousel-dots">
             {projects.map((_, index) => (
               <button
                 key={index}
-                className={`carousel-dot ${index === currentIndex ? "carousel-dot-active" : ""
-                  }`}
+                className={`carousel-dot ${index === currentIndex ? "carousel-dot-active" : ""}`}
                 onClick={() => goToSlide(index)}
                 aria-label={`Go to project ${index + 1}`}
                 data-cursor="disable"
