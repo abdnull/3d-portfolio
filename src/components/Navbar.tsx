@@ -41,7 +41,7 @@ const Navbar = () => {
   return (
     <>
       <div className="header">
-        <a href="/#" className="navbar-title" data-cursor="disable">ABM</a>
+        <a href="/#" className="navbar-title" data-cursor="disable">AB</a>
         <a href="https://calendly.com/abdullah-brandmanager/30min" className="navbar-connect" data-cursor="disable" target="_blank" rel="noreferrer">Book a Free Strategy Call</a>
         <ul>
           <li><a data-href="#about" href="#about"><HoverLinks text="ABOUT" /></a></li>
